@@ -1,1 +1,2 @@
-Welcome to the mosaic wiki!
+# Strata Meeting Attendance Management
+Use the sidebar to view each module's instructions
